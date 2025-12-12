@@ -1,0 +1,97 @@
+body {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  background: #0f172a;
+  font-family: Arial, sans-serif;
+}
+
+.calculator {
+  background: #1e293b;
+  padding: 20px;
+  border-radius: 20px;
+  width: 320px;
+  box-shadow: 0 10px 30px rgba(0,0,0,0.5);
+}
+
+.display {
+  background: #334155;
+  border-radius: 15px;
+  padding: 10px;
+  margin-bottom: 15px;
+  text-align: right;
+  min-height: 80px;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-end;
+}
+
+.previous {
+  color: #94a3b8;
+  font-size: 14px;
+}
+
+.current {
+  color: #f8fafc;
+  font-size: 32px;
+  word-break: break-all;
+}
+
+.buttons {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 10px;
+}
+
+button {
+  padding: 20px;
+  font-size: 18px;
+  border: none;
+  border-radius: 10px;
+  cursor: pointer;
+  color: white;
+  background: #475569;
+  transition: all 0.2s;
+}
+
+button:hover {
+  background: #64748b;
+}
+
+button.operator {
+  background: #f97316;
+}
+
+button.operator:hover {
+  background: #ea580c;
+}
+
+button.equals {
+  background: #22c55e;
+  grid-row: span 2;
+}
+
+button.equals:hover {
+  background: #16a34a;
+}
+
+button.clear {
+  background: #ef4444;
+}
+
+button.clear:hover {
+  background: #dc2626;
+}
+
+button.delete {
+  background: #64748b;
+}
+
+button.delete:hover {
+  background: #475569;
+}
+
+button.zero {
+  grid-column: span 2;
+}
